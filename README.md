@@ -25,5 +25,6 @@ Buenas prácticas aplicadas
 •	gunicorn en lugar de flask run (servidor de producción)
 •	Variables de entorno para configuración dinámica
 Imagen en Docker Hub
-docker pull TU_USUARIO/devops-portfolio:latest EOF
+docker pull TU_USUARIO/devops-portfolio:latest 
+EOF
 
