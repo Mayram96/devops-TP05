@@ -26,5 +26,5 @@ Buenas prácticas aplicadas
 •	Variables de entorno para configuración dinámica
 Imagen en Docker Hub
 docker pull TU_USUARIO/devops-portfolio:latest 
-EOF
+
 
